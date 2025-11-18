@@ -1,0 +1,218 @@
+.baoquatkhoi{
+    display: flex;
+    gap: 11px;
+}
+.khoiM{
+    width: 600px;
+    
+    
+}
+.khoiM div{
+    margin-bottom: 17px;
+    
+}
+.mot{
+    display: flex;
+    justify-content: center;
+    height: 429px;
+    gap: 15px;
+    padding-top: 7px;
+    
+
+}
+.motnho{
+    width: 300px;
+}
+.motnho img{
+    width: 279px;
+    padding-top: 20px;
+    padding-left: 11px;
+
+}
+.hai{
+    display: flex;
+    height: 40px;
+    padding-top: 3px;
+    
+}
+.a{
+    display: flex;
+    gap: 15px;
+    width:700px ;
+    height: 397px;
+    justify-content: center;
+    padding-top: 10px;
+
+}
+.a h3{
+    color: aliceblue;
+}
+.mennu div h2{
+    color: aliceblue;
+}
+
+.nhi div{
+    margin-bottom: 3px;
+
+}
+
+.phandu{
+    width: 1500px;
+    background-repeat: repeat;
+}
+.haiM h2{
+    text-align: center;
+    align-items: center;
+    margin-top: 5px;
+}
+.backk{
+    background-image: url('muctieua.png');
+    width: 1250px;
+    height: 400px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+    padding-top: 20px;
+    padding-right: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    
+}
+.noibac{
+    display: flex;
+    gap: 10px;
+    
+    
+}
+
+.aa{
+    width: 890px;
+    height: 100px;
+}
+.ab{
+    display: flex;
+    gap: 10px;
+    padding-top: 3px;
+
+}
+.hai h2{
+    width: 100px;
+}
+.ss{
+    display: flex;
+    width: 215px;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+
+}
+.sc{
+    display: flex;
+    width: 169px;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+}
+.check{
+    border-radius: 20px;
+    border: none;
+    font-size:20px ;
+    width: 1250px;
+    background-color: rgba(55, 63, 125);
+}
+.tinhnang{
+    width: 240px;
+    padding-left: 20px;
+    display: flex;
+
+}
+.muc{
+  padding-left: 6px;
+  text-align: center;
+  height:580px ;
+}
+.baba{
+    direction: rtl;
+    display: flex;
+    height: 50px;
+    width: 505px;
+    margin-left: auto;
+    gap: 20px;
+    padding-top: 9px;
+    padding-bottom: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    
+}
+.baba a{
+    text-decoration: none;
+}
+
+.bahai{
+    direction: rtl;
+    display: flex;
+    height: 50px;
+    width: 330px;
+    margin-left: auto;
+    gap: 20px;
+    padding-top: 9px;
+    padding-bottom: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.bamot{
+    direction: rtl;
+    display: flex;
+    height: 50px;
+    width: 150px;
+    margin-left: auto;
+    padding-top: 9px;
+    padding-bottom: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    
+}
+.backkMa{
+    width: 150px;
+    height: 45px;
+    padding-right: 20px;
+}
+.backkMa h2{
+    margin-left: 15px;
+    margin-top: 4px;
+    text-align: center;
+
+}
+.backkMb{
+    
+    width: 150px;
+    height: 45px;
+}
+.khong input{
+    padding-left: 55px;
+    position: relative;
+}
+.khong img{
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    left: 310px;
+    bottom: 923px;
+
+}
+.huongdan{
+    height: 322px;
+}
+.huongdan img{
+    height: 305px;
+    padding-top: 7px;
+    padding-left: 10px;
+    
+}
+
+
+
+
+

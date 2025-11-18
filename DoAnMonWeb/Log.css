@@ -1,0 +1,110 @@
+.body {
+    padding-top: 225px;
+    padding-left: 30%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow: hidden;
+
+}
+.baoquatkhoi{
+    display: flex;
+    width: 735px;
+    height: 440px;
+    padding-top: 40px;
+    padding-left: 50px;
+    position: relative;
+}
+.khoiM{
+    width: 260px;
+    padding-left: 30px;
+    height: 390px;
+    display: flex;
+    flex-direction:column ;
+    align-items: center;
+    border-left: 2px solid black;
+}
+.khoiM h1{
+    color: aliceblue;
+}
+.khoiM input{
+    margin-bottom: 20px;
+    width: 280px;
+    height: 40px;
+    padding-left: 15px;
+}
+.nhap{
+    border-radius: 20px;
+    border: none;
+    font-size:20px ;
+}
+.nhapMot{
+    position: relative;
+}
+.nhapMot img{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    right: 10px;
+}
+.nhapHai{
+    position: relative;
+}
+.nhapHai img{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    right: 10px;
+}
+.nhapBa{
+    position: relative;
+}
+.nhapBa img{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    right: 10px;
+}
+.nhapBon{
+    position: relative;
+}
+.nhapBon img{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    right: 10px;
+}
+.nutxacnhanlogin {
+    width: 230px;
+    height: 50px;
+    border-radius: 25px;
+}
+.nutxacnhanlogin h2 {
+    padding-left: 80px;
+    padding-bottom: 500px;
+    margin: 10px;
+    text-decoration: none;
+}
+.nutxacnhanlogin a{
+    text-decoration: none;
+}
+
+
+
+
+
+
+
+.khoiH{
+    background-image: url('rokkau.png');
+    width: 500px;
+    height:430px;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 330px;
+    
+}
+.khoiH img{
+    width: 100px;
+    padding-left: 300px;
+}
+
